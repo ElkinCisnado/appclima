@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>App del clima</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="img/png" href="/img/favicon/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="img/svg+ml" href="/img/favicon/favicon.svg" />
+    <link rel="shortcut icon" href="img/favicon/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/img/favicon/apple-touch-icon.png" />
+    <link name="apple-mobile-web-app-title" content="Aplicacion del clima" />
+    <link rel="manifest" href="/img/favicon/site.webmanifest" />
+</head>
+
+<body>
+    <div class="container my-5">
+        <h1 class="text-center title">El clima en:</h1>
+        <form class="search-loaction">
+            <input type="text" name="city" placeholder="El clima en?" autocomplete="off"
+                class="form-control text-muted form-rounded p-4 shadow-sm" />
+        </form>
+
+        <div class="card rounded my-3 shadow-lg d-none back-card">
+            <div class="card-top text-center">
+                <div class="city-name my-3">
+                    <p class="city-text">Honduras</p>
+                    <span>...</span>
+                </div>
+                <img src="img/night_image.svg" alt="" class="card-img-top time" />
+            </div>
+
+            <div class="card-body">
+                <div class="card-mid row align-items-center">
+                    <div class="col-8 text-center temp">
+                        <span class="main-temp">30&deg;C</span>
+                    </div>
+                    <div class="col-4 condition-temp">
+                        <p class="condition">Tormenta en truenos</p>
+                        <p class="high">30&deg;C</p>
+                        <p class="low">27&deg;C</p>
+                    </div>
+                </div>
+
+                <div class="icon-container card shadow mx-auto">
+                    <img class="weather-icon" src="img/cloud.svg" alt="" />
+                </div>
+                
+                <div class="card-buttom px-5 py-4 row">
+                    <div class="col text-center">
+                        <p class="feels-like">30&deg;C</p>
+                        <span>Sensacion termica</span>
+                    </div>
+                    <div class="col text-center">
+                        <p class="humidity">55%</p>
+                        <span> humedad</span>
+                    </div>
+                </div>
+
+                <hr class="text-muted">
+                <h6 class="text-center text-muted mb-3 text-uppercase" style="letter-spacing: 1px; font-size: 0.8rem;">Pronóstico Próximos Días</h6>
+                <div class="row forecast-container text-center justify-content-center px-2">
+                    </div>
+                </div>
+        </div>
+    </div>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/request.js"></script>
+    <script src="js/index.js"></script>
+</body>
+
+</html>
